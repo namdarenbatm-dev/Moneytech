@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "MONEYTECH Executive Studio",
+  "short_name": "MONEYTECH",
+  "description": "استودیوی ارائه مدیریتی مانی‌تک",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f3f9",
+  "theme_color": "#101a30",
+  "icons": [
+    {"src": "pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
