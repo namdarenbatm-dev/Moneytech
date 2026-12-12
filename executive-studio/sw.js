@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = 'moneytech-pwa:' + scope.pathname + ':';
-const cacheName = cachePrefix + 'bf81a414a3818f1360a5';
+const cacheName = cachePrefix + 'c850cd3643a12a651802';
 const appUrl = new URL('index.html', scope).href;
 const entryPaths = ['', 'index.html', 'studio.html'].map(path => new URL(path, scope).pathname);
 
